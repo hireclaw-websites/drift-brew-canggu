@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Drift Brew — Canggu</title>
+  <meta name="description" content="Drift Brew is a premium black-and-white cafe in Canggu for surfers and digital nomads. Specialty coffee, clean food, quiet corners, and a refined coastal vibe.">
+  <meta name="theme-color" content="#0a0a0a">
+  <style>
+    :root{--bg:#fff;--text:#0a0a0a;--muted:#666;--line:#e9e9e9;--soft:#f6f6f6;--card:#fcfcfc;--shadow:0 18px 60px rgba(0,0,0,.08);--radius:22px;--max:1180px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
+    .wrap{width:min(var(--max),calc(100% - 32px));margin:auto}.section{padding:86px 0}.muted{color:var(--muted)}.pill{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;color:#111;font-size:12px;letter-spacing:.12em;text-transform:uppercase}.dot{width:6px;height:6px;border-radius:50%;background:#111;display:inline-block}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 20px;border-radius:999px;border:1px solid #111;background:#111;color:#fff;font-weight:600;transition:.2s ease}.btn:hover{transform:translateY(-1px);box-shadow:var(--shadow)}.btn.alt{background:#fff;color:#111;border-color:var(--line)}
+    header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.82);backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid rgba(0,0,0,.06)}nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0}.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}.brand-mark{width:30px;height:30px;border:2px solid #111;border-radius:50%;display:grid;place-items:center;font-size:12px}.nav-links{display:flex;gap:22px;align-items:center}.nav-links a{font-size:14px;color:#222}.nav-links a:hover{color:#000}
+    .hero{padding:74px 0 44px;position:relative;overflow:hidden}.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;filter:blur(30px);opacity:.06;pointer-events:none}.hero:before{width:440px;height:440px;background:#000;top:-120px;right:-120px}.hero:after{width:360px;height:360px;background:#000;left:-120px;bottom:-120px}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:end}.kicker{margin-bottom:18px}.hero h1{font-size:clamp(44px,8vw,90px);line-height:.94;letter-spacing:-.05em;margin:0 0 18px;max-width:8.5ch}.hero p{font-size:18px;color:#333;max-width:640px;margin:0 0 28px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.hero-card{background:linear-gradient(180deg,#111,#000);color:#fff;border-radius:28px;padding:26px;box-shadow:var(--shadow);min-height:420px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}.hero-card:before{content:"";position:absolute;inset:auto -30px -80px auto;width:240px;height:240px;border-radius:50%;border:1px solid rgba(255,255,255,.16)}.hero-card:after{content:"";position:absolute;inset:28px 28px auto auto;width:72px;height:72px;border-radius:50%;border:1px solid rgba(255,255,255,.12)}.card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.mini{font-size:12px;text-transform:uppercase;letter-spacing:.16em;color:rgba(255,255,255,.72)}.big-quote{font-size:27px;line-height:1.2;letter-spacing:-.03em;max-width:13ch}.hero-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}.hero-list div{padding:14px;border:1px solid rgba(255,255,255,.12);border-radius:18px;background:rgba(255,255,255,.03)}.hero-list strong{display:block;font-size:22px;margin-bottom:2px}.hero-list span{color:rgba(255,255,255,.72);font-size:14px}
+    .strip{padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fbfbfb}.strip-row{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.strip-item{font-size:14px;color:#222;display:flex;align-items:center;gap:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .section-head{display:flex;justify-content:space-between;gap:20px;align-items:end;margin-bottom:28px}.section-head h2{font-size:clamp(30px,4vw,52px);letter-spacing:-.04em;line-height:1;margin:0}.section-head p{max-width:520px;margin:0;color:#444}
+    .menu-grid,.price-grid,.test-grid,.contact-grid{display:grid;gap:18px}.menu-grid{grid-template-columns:1fr 1fr}.price-grid{grid-template-columns:repeat(3,1fr)}.test-grid{grid-template-columns:repeat(3,1fr)}.contact-grid{grid-template-columns:1.15fr .85fr}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:0 8px 30px rgba(0,0,0,.03)}.menu-cat h3,.price h3,.contact-card h3{margin:0 0 14px;font-size:20px;letter-spacing:-.02em}.item{display:grid;grid-template-columns:1fr auto;gap:10px;padding:14px 0;border-top:1px solid var(--line)}.item:first-of-type{border-top:0;padding-top:0}.item strong{display:block;font-size:16px}.item span{color:var(--muted);font-size:14px}.price-tag{font-weight:700;white-space:nowrap}.price{display:flex;flex-direction:column;gap:10px}.price .top{display:flex;justify-content:space-between;align-items:center;gap:12px}.price .value{font-size:34px;letter-spacing:-.05em;font-weight:800}.price ul{padding:0;margin:0;list-style:none}.price li{padding:8px 0;border-top:1px solid var(--line);color:#333}.price.featured{background:#111;color:#fff;border-color:#111;box-shadow:var(--shadow)}.price.featured li{border-color:rgba(255,255,255,.12);color:rgba(255,255,255,.8)}.price.featured .muted{color:rgba(255,255,255,.72)}
+    .quote{display:flex;flex-direction:column;gap:18px}.stars{letter-spacing:.2em;font-size:13px}.quote p{margin:0;font-size:17px;line-height:1.6}.person{display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:10px;border-top:1px solid var(--line)}.person strong{display:block}.person span{color:var(--muted);font-size:14px}.quote.dark{background:#111;color:#fff;border-color:#111}.quote.dark .person{border-color:rgba(255,255,255,.12)}.quote.dark span,.quote.dark .stars{color:rgba(255,255,255,.74)}
+    .contact-card{height:100%}.contact-list{display:grid;gap:14px;margin-top:12px}.contact-row{display:flex;justify-content:space-between;gap:18px;padding:14px 0;border-top:1px solid var(--line)}.contact-row:first-child{border-top:0;padding-top:0}.mapish{background:linear-gradient(180deg,#131313,#000);border-radius:28px;padding:26px;color:#fff;min-height:100%;display:flex;flex-direction:column;justify-content:space-between;box-shadow:var(--shadow)}.mapish small{letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.72)}.mapish h3{font-size:30px;letter-spacing:-.04em;margin:10px 0 8px}.mapish p{color:rgba(255,255,255,.78);max-width:34ch}.socials{display:flex;gap:12px;flex-wrap:wrap}.social{padding:12px 16px;border:1px solid rgba(255,255,255,.15);border-radius:999px;color:#fff;background:rgba(255,255,255,.04)}
+    footer{padding:22px 0 34px;border-top:1px solid var(--line);color:#555;font-size:14px}.foot{display:flex;justify-content:space-between;gap:16px;align-items:center}
+    @media (max-width:980px){.hero-grid,.contact-grid,.menu-grid,.price-grid,.test-grid,.strip-row{grid-template-columns:1fr}.hero-card{min-height:auto}.nav-links{display:none}.section{padding:72px 0}.hero{padding-top:52px}.section-head{align-items:start;flex-direction:column}.foot{flex-direction:column;align-items:flex-start}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav>
+        <a class="brand" href="#top" aria-label="Drift Brew home">
+          <span class="brand-mark">DB</span>
+          <span>Drift Brew</span>
+        </a>
+        <div class="nav-links">
+          <a href="#menu">Menu</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#testimonials">Reviews</a>
+          <a href="#contact">Contact</a>
+          <a class="btn" href="https://instagram.com/" target="_blank" rel="noreferrer">Instagram</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="kicker pill"><span class="dot"></span> Canggu, Bali</div>
+          <h1>Fuel the drift.</h1>
+          <p>Drift Brew is a premium coffee spot built for early surf checks, clean focus, and slow afternoons. Minimal, modern, and made for surfers and digital nomads.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#menu">See Menu</a>
+            <a class="btn alt" href="#contact">Visit Us</a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Brand highlights">
+          <div class="card-top">
+            <div>
+              <div class="mini">Positioning</div>
+              <div class="big-quote">Specialty coffee, premium calm, coastal energy.</div>
+            </div>
+            <div class="mini">Since sunrise</div>
+          </div>
+          <div class="hero-list">
+            <div><strong>Fast Wi-Fi</strong><span>Remote work ready</span></div>
+            <div><strong>Post-surf</strong><span>Cold brew & recovery bowls</span></div>
+            <div><strong>Minimal menu</strong><span>Curated, not crowded</span></div>
+            <div><strong>Premium vibe</strong><span>Black & white aesthetic</span></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="strip">
+      <div class="wrap strip-row">
+        <div class="strip-item"><span class="dot"></span> Specialty espresso & signature brews</div>
+        <div class="strip-item"><span class="dot"></span> Refined breakfast and all-day bowls</div>
+        <div class="strip-item"><span class="dot"></span> Quiet corners for focused work</div>
+        <div class="strip-item"><span class="dot"></span> Minutes from the beach in Canggu</div>
+      </div>
+    </section>
+
+    <section class="section" id="menu">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Menu highlights</h2>
+          <p>Clean flavors, sharp execution, and a menu designed for repeat mornings. Prices in IDR.</p>
+        </div>
+        <div class="menu-grid">
+          <div class="card menu-cat">
+            <h3>Coffee & drinks</h3>
+            <div class="item"><div><strong>Black Tide Espresso</strong><span>Double shot, bold and chocolatey</span></div><div class="price-tag">28k</div></div>
+            <div class="item"><div><strong>Flat White</strong><span>Silky milk, house espresso blend</span></div><div class="price-tag">38k</div></div>
+            <div class="item"><div><strong>Salted Coconut Cold Brew</strong><span>Canggu favorite, smooth and bright</span></div><div class="price-tag">45k</div></div>
+            <div class="item"><div><strong>Matcha Cloud</strong><span>Ceremonial matcha with oat milk</span></div><div class="price-tag">46k</div></div>
+            <div class="item"><div><strong>Yuzu Spark</strong><span>House citrus soda over ice</span></div><div class="price-tag">34k</div></div>
+          </div>
+          <div class="card menu-cat">
+            <h3>Food</h3>
+            <div class="item"><div><strong>Drift Bowl</strong><span>Granola, coconut yogurt, banana, berries</span></div><div class="price-tag">62k</div></div>
+            <div class="item"><div><strong>Avocado Sourdough</strong><span>Whipped feta, lime, chili oil</span></div><div class="price-tag">68k</div></div>
+            <div class="item"><div><strong>Protein Breakfast Wrap</strong><span>Eggs, greens, chicken, herb mayo</span></div><div class="price-tag">74k</div></div>
+            <div class="item"><div><strong>Tuna Poke Rice</strong><span>Fresh tuna, edamame, sesame, pickles</span></div><div class="price-tag">88k</div></div>
+            <div class="item"><div><strong>Burnt Basque Cheesecake</strong><span>Small batch, sea salt finish</span></div><div class="price-tag">48k</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pricing" style="padding-top:0">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Pricing</h2>
+          <p>Flexible options for grab-and-go mornings, deeper work sessions, and slow post-surf resets.</p>
+        </div>
+        <div class="price-grid">
+          <div class="card price">
+            <div class="top">
+              <h3>Quick Stop</h3>
+              <span class="pill">Best for sunrise</span>
+            </div>
+            <div class="value">55k</div>
+            <div class="muted">Coffee + pastry combo</div>
+            <ul>
+              <li>Any espresso-based drink</li>
+              <li>Butter croissant or banana loaf</li>
+              <li>Fast takeaway option</li>
+            </ul>
+          </div>
+          <div class="card price featured">
+            <div class="top">
+              <h3>Work Session</h3>
+              <span class="pill" style="background:#fff;color:#111;border-color:#fff">Popular</span>
+            </div>
+            <div class="value">120k</div>
+            <div class="muted">Built for digital nomads</div>
+            <ul>
+              <li>One specialty coffee</li>
+              <li>One breakfast or lunch item</li>
+              <li>Priority seating near power</li>
+            </ul>
+          </div>
+          <div class="card price">
+            <div class="top">
+              <h3>Post-Surf Reset</h3>
+              <span class="pill">Recovery</span>
+            </div>
+            <div class="value">135k</div>
+            <div class="muted">Refuel after the session</div>
+            <ul>
+              <li>Cold brew or fresh juice</li>
+              <li>Protein wrap or poke rice</li>
+              <li>Cheesecake add-on for +20k</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="testimonials" style="padding-top:0">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>What people say</h2>
+          <p>Consistent coffee, considered details, and the kind of atmosphere people return to daily.</p>
+        </div>
+        <div class="test-grid">
+          <div class="card quote dark">
+            <div class="stars">★★★★★</div>
+            <p>"Exactly what Canggu needed — premium coffee without the noise. Clean aesthetic, strong flat white, and enough calm to actually work."</p>
+            <div class="person"><div><strong>Maya R.</strong><span>Product Designer</span></div><span>4.9/5</span></div>
+          </div>
+          <div class="card quote">
+            <div class="stars">★★★★★</div>
+            <p>"I come after surf almost every morning. The cold brew is elite and the poke rice is light, fresh, and worth the ride over."</p>
+            <div class="person"><div><strong>Luca T.</strong><span>Surfer</span></div><span>Local favorite</span></div>
+          </div>
+          <div class="card quote">
+            <div class="stars">★★★★★</div>
+            <p>"Minimal, premium, and dependable. Good Wi-Fi, power points, no clutter, no gimmicks. Drift Brew feels thoughtfully edited."</p>
+            <div class="person"><div><strong>Jess K.</strong><span>Freelance Strategist</span></div><span>Remote worker</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact" style="padding-top:0">
+      <div class="wrap contact-grid">
+        <div class="card contact-card">
+          <div class="section-head" style="margin-bottom:10px">
+            <h2 style="font-size:clamp(30px,4vw,44px)">Visit Drift Brew</h2>
+          </div>
+          <div class="contact-list">
+            <div class="contact-row"><strong>Location</strong><span class="muted">Jl. Pantai Batu Bolong, Canggu, Bali</span></div>
+            <div class="contact-row"><strong>Hours</strong><span class="muted">Daily · 6:30 AM — 6:00 PM</span></div>
+            <div class="contact-row"><strong>Phone</strong><a class="muted" href="tel:+6281234567890">+62 812 3456 7890</a></div>
+            <div class="contact-row"><strong>Email</strong><a class="muted" href="mailto:hello@driftbrewcanggu.com">hello@driftbrewcanggu.com</a></div>
+            <div class="contact-row"><strong>Instagram</strong><a class="muted" target="_blank" rel="noreferrer" href="https://instagram.com/driftbrewcanggu">@driftbrewcanggu</a></div>
+          </div>
+        </div>
+        <div class="mapish">
+          <div>
+            <small>Designed for</small>
+            <h3>Surfers. Nomads. Repeat mornings.</h3>
+            <p>A black-and-white space with sharp coffee, calm energy, and a premium Canggu rhythm from first light to last pour.</p>
+          </div>
+          <div class="socials">
+            <a class="social" href="https://instagram.com/driftbrewcanggu" target="_blank" rel="noreferrer">Open Instagram</a>
+            <a class="social" href="mailto:hello@driftbrewcanggu.com">Email Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <div>© <span id="year"></span> Drift Brew, Canggu.</div>
+      <div>Modern coffee for coastal focus.</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
